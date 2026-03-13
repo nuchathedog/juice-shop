@@ -10,7 +10,12 @@ import express from 'express';
 const app = express();
 
 // ...
+function checkUserStatus(userId: number) {
+    const sessionTimeoutValue = 3600; // This variable is never used
+    const isActive = true;
 
+    return isActive;
+}
 require('./lib/startup/validateDependencies')().then(() => {
   const server = require('./server')
   server.start()
